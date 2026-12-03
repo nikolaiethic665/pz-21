@@ -9,7 +9,7 @@
   <body>
     <header class="header">
       <div>Библиотека</div>
-      <nav><a href="#books">Книги</a><a href="#about">О проекте</a></nav>
+      <nav aria-label="Разделы библиотеки"><a href="#books">Книги</a><a href="#about">О проекте</a></nav>
     </header>
     <main>
       <section class="hero">
@@ -21,16 +21,16 @@
             Проверьте страницу с точки зрения клавиатурной навигации и
             скринридера.
           </p>
-          <div class="hero__button" tabindex="0">Открыть каталог</div>
+          <a class="hero__button" href="#books">Открыть каталог</a>
         </div>
       </section>
       <section id="books">
         <h2>Популярные книги</h2>
         <article class="book">
-          <img src="./images/book.svg" />
+          <img src="./images/book.svg" alt="Иллюстрация книги по веб-разработке" />
           <h3>Основы веб-разработки</h3>
           <p>Введение в HTML и CSS.</p>
-          <a href="#">Подробнее</a>
+          <a href="#about">Подробнее о библиотеке</a>
         </article>
       </section>
       <section id="about"><h2>О проекте</h2></section>
